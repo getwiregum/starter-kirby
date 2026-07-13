@@ -1,0 +1,7 @@
+title: Error
+icon: alert
+
+options:
+  changeStatus: false
+  changeSlug: false
+  delete: false

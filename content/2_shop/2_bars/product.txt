@@ -1,0 +1,29 @@
+Title: Bars
+
+----
+
+Shortdescription: Framed screen print, 50 × 70 cm. Numbered edition of 50.
+
+----
+
+Description: A rhythm of vertical bars, printed on heavyweight cotton paper and framed in black-stained oak. WireGum serves the smaller edition's higher price live from the workspace.
+
+----
+
+Ctalabel: Add to cart
+
+----
+
+Wiregumproductid: wg_8f71c0e093
+
+----
+
+Fallbackprice: €220.00
+
+----
+
+Cover: bars.jpg
+
+----
+
+Uuid: m041j8m36twkanmc

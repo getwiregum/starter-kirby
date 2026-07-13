@@ -1,0 +1,5 @@
+Title: Kirbygum
+
+----
+
+Description: A demo storefront where Kirby owns the content and WireGum wires the catalog, cart and Stripe Checkout.

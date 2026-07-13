@@ -1,0 +1,29 @@
+Title: Arc
+
+----
+
+Shortdescription: Framed screen print, 50 × 70 cm. Numbered edition of 100.
+
+----
+
+Description: Concentric arcs over a quiet baseline, printed on heavyweight cotton paper and framed in black-stained oak. A useful example of a single-variant product connected to WireGum.
+
+----
+
+Ctalabel: Add to cart
+
+----
+
+Wiregumproductid: wg_fcd1baf97d
+
+----
+
+Fallbackprice: €150.00
+
+----
+
+Cover: arc.jpg
+
+----
+
+Uuid: hzenkdpxulsdv6yv

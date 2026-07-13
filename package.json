@@ -1,0 +1,17 @@
+{
+  "name": "starter-kirby",
+  "private": true,
+  "engines": {
+    "node": ">=18.20.1"
+  },
+  "scripts": {
+    "dev": "concurrently \"npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/site.css --watch\" \"esbuild src/js/site.js --bundle --outdir=assets/js --watch\"",
+    "build": "npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/site.css --minify && esbuild src/js/site.js --bundle --minify --outdir=assets/js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.28.1",
+    "tailwindcss": "^4.3.0"
+  }
+}

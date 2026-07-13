@@ -1,0 +1,26 @@
+/kirby
+/node_modules
+/vendor
+/.env
+
+# Runtime files managed by Kirby
+/media/*
+!/media/index.html
+/site/cache/*
+!/site/cache/index.html
+/site/accounts/*
+!/site/accounts/index.html
+/site/logs/*
+!/site/logs/index.html
+/site/sessions/*
+!/site/sessions/index.html
+
+# Local editor and operating-system files
+.DS_Store
+Icon
+/.vscode
+/.idea
+*.sublime-workspace
+
+# Never commit a Kirby license or local environment configuration
+/site/config/.license

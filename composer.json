@@ -1,0 +1,33 @@
+{
+  "name": "getwiregum/starter-kirby",
+  "description": "A Kirby storefront starter powered by the WireGum widget.",
+  "type": "project",
+  "keywords": [
+    "kirby",
+    "wiregum",
+    "ecommerce",
+    "starterkit"
+  ],
+  "license": "MIT",
+  "homepage": "https://wiregum.com",
+  "support": {
+    "issues": "https://github.com/getwiregum/starter-kirby/issues",
+    "source": "https://github.com/getwiregum/starter-kirby"
+  },
+  "require": {
+    "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+    "getkirby/cms": "^5.2"
+  },
+  "config": {
+    "allow-plugins": {
+      "getkirby/composer-installer": true
+    },
+    "optimize-autoloader": true
+  },
+  "scripts": {
+    "start": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php -S localhost:8000 kirby/router.php"
+    ]
+  }
+}

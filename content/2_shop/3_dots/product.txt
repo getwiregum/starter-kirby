@@ -1,0 +1,29 @@
+Title: Dots
+
+----
+
+Shortdescription: Framed screen print, 50 × 70 cm. Open edition.
+
+----
+
+Description: A regular grid of dots with a single accent, printed on heavyweight cotton paper and framed in black-stained oak. The open edition keeps it affordable.
+
+----
+
+Ctalabel: Add to cart
+
+----
+
+Wiregumproductid: wg_f7f0bfd151
+
+----
+
+Fallbackprice: €90.00
+
+----
+
+Cover: dots.jpg
+
+----
+
+Uuid: gmvz6qioggzn3pd2

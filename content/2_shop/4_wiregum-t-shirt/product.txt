@@ -1,0 +1,29 @@
+Title: WireGum t-shirt
+
+----
+
+Shortdescription: A heavyweight cotton t-shirt with Size and Color options.
+
+----
+
+Description: The product page renders WireGum's variant selectors automatically. Try Size and Color to see the selected variant and live price stay in sync with the cart.
+
+----
+
+Ctalabel: Add to cart
+
+----
+
+Wiregumproductid: wg_f8f1a67b9e
+
+----
+
+Fallbackprice: €32.00
+
+----
+
+Cover: wiregum-t-shirt.jpg
+
+----
+
+Uuid: bswc0zcztkp3nfi3

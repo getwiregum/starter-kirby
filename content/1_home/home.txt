@@ -1,0 +1,13 @@
+Title: Home
+
+----
+
+Headline: Content first, commerce wired
+
+----
+
+Text: Kirby keeps the editorial layer close to your team. WireGum adds live products, variants, cart state and Stripe Checkout, without changing how you manage pages in the Panel.
+
+----
+
+Uuid: mabwjx699xz5phn9

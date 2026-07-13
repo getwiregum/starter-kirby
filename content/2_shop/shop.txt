@@ -1,0 +1,9 @@
+Title: Shop
+
+----
+
+Text: A small product catalogue that keeps product stories in Kirby while WireGum manages the sellable catalog and checkout flow.
+
+----
+
+Uuid: cqkewmobnhced3yj
