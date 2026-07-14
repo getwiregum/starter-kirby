@@ -54,13 +54,13 @@ $locale = option('wiregum.locale', 'en');
   <?= css('assets/css/site.css') ?>
 
   <?php if ($widgetUrl !== '' && $organization !== ''): ?>
-    <!-- site.js verifies the storefront origin before loading the widget, preserving Kirby fallback markup when configuration is incomplete. -->
+    <!-- The widget reads this config, hydrates the [data-wiregum-*] markup, and exposes html[data-wiregum-status] for the CSS skeleton. Kirby markup stays intact when this origin is not authorized. -->
     <script type="application/json" data-wiregum-config><?= json_encode([
-      'widgetUrl' => $widgetUrl,
       'organization' => $organization,
       'locale' => $locale,
       'successPath' => '/',
       'cancelPath' => '/shop',
     ], JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
+    <script async src="<?= esc($widgetUrl, 'attr') ?>"></script>
   <?php endif ?>
 </head>

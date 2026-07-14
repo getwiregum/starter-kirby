@@ -65,8 +65,8 @@ Then:
 
 ## How the integration works
 
-- [site/snippets/head.php](site/snippets/head.php) embeds the WireGum settings as a JSON block
-- [src/js/wiregum.js](src/js/wiregum.js) reads it, verifies the storefront origin is authorized, then injects the widget script. It also exposes the loading state on `<html data-wiregum-status>` for the CSS skeleton
+- [site/snippets/head.php](site/snippets/head.php) embeds the WireGum settings as a JSON `data-wiregum-config` block and loads the widget script; no custom JavaScript is needed
+- The widget reads the config, hydrates the commerce markup, and exposes its lifecycle on `<html data-wiregum-status>` (`loading`, `ready`, `unavailable`) for the CSS skeleton. When the origin is not authorized it keeps the Kirby markup intact and disables the buy buttons instead
 - Templates mark up commerce hooks with `data-wiregum-*` attributes: the product scope ([site/templates/product.php](site/templates/product.php)), prices, the variant selector, quantity and add-to-cart
 - The cart drawer ([site/snippets/cart-drawer.php](site/snippets/cart-drawer.php)) contains a hidden `data-wiregum-cart-item` template the widget clones for every line, keeping the markup fully themeable
 - The widget renders variant selectors automatically for multi-variant products, as shown by the seeded t-shirt

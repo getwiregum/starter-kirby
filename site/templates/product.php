@@ -35,7 +35,7 @@
         </div>
       </div>
 
-      <!-- Only visible when the WireGum preflight fails (html[data-wiregum-status="unavailable"]). -->
+      <!-- Only visible when the widget cannot reach an authorized workspace (html[data-wiregum-status="unavailable"]). -->
       <p class="mt-5 hidden text-xs leading-snug" data-wiregum-unavailable-note>
         Live commerce is disabled on this origin. The demo workspace only authorizes <code>http://starter-kirby.test</code> — see the README to connect your own workspace.
       </p>
