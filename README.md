@@ -14,7 +14,7 @@ Read the full integration guide at [wiregum.com/docs/kirby](https://wiregum.com/
 - A home page with a hero, a "how it works" section and featured products picked in the Panel
 - A shop catalog with quick add-to-cart, and product pages with live prices and variant selectors
 - An accessible, fully themeable cart drawer
-- Graceful degradation: before loading the widget, the starter checks that the storefront endpoint is reachable from the current origin. If it is not, Kirby's images, copy and fallback prices stay visible and the buy buttons are disabled. No widget error replaces your content
+- Graceful degradation: the widget checks that the storefront API is reachable from the current origin. If it is not, Kirby's images, copy and fallback prices stay visible and the buy buttons are disabled. No widget error replaces your content
 - Four seeded demo products, including a t-shirt with Size and Color variants, wired to the public WireGum demo workspace
 - Tailwind CSS v4 with a small token set (Mona Sans, monochrome palette, WireGum pink reserved for the cart badge) and a few small dependency-free ES modules
 
@@ -41,7 +41,7 @@ During development, run `npm run dev` in a second terminal to watch Tailwind and
 
 ### Try the live demo flow
 
-The seeded content points at the public WireGum demo workspace, which only authorizes the origin `http://starter-kirby.test`. Serve the project under that host (with [Laravel Herd](https://herd.laravel.com) or Valet, a folder named `starter-kirby` gives you exactly that) and the full flow works out of the box: live prices, variant selectors, cart and Stripe test checkout.
+The seeded content points at the public WireGum demo workspace, which authorizes the local origin `http://starter-kirby.test` and the hosted demo at `https://starter-kirby.wiregum.com`. Serve the project locally under `http://starter-kirby.test` (with [Laravel Herd](https://herd.laravel.com) or Valet, a folder named `starter-kirby` gives you exactly that) and the full flow works out of the box: live prices, variant selectors, cart and Stripe test checkout.
 
 On any other origin (including `localhost:8000`) the demo runs in fallback mode by design: Kirby's content and fallback prices stay visible while **Add to cart** and checkout are disabled. Connect your own workspace and authorize your origin to lift that.
 
@@ -86,7 +86,7 @@ site/blueprints/           Panel schemas for Site, Home, Shop and Product
 site/controllers/          Template logic (featured products, catalog)
 site/snippets/             Layout, header, footer, product card, cart drawer
 site/templates/            Storefront page templates
-src/js/                    Cart drawer a11y, widget loader, wordmark effect
+src/js/                    Cart drawer a11y and wordmark effect
 ```
 
 ## Deploying
