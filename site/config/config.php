@@ -14,7 +14,7 @@ return [
     // The defaults point at the public WireGum demo workspace so a fresh clone
     // works out of the box. Replace them before going live.
     'wiregum' => [
-        'widgetUrl' => getenv('WIREGUM_WIDGET_URL') ?: 'https://wiregum--develop.marcomezzavilla.deno.net/api/storefront/widget',
+        'widgetUrl' => getenv('WIREGUM_WIDGET_URL') ?: 'https://develop.wiregum.com/api/storefront/widget',
         'organization' => getenv('WIREGUM_ORGANIZATION') ?: 'iperstudio-a475c5bd',
         'locale' => getenv('WIREGUM_LOCALE') ?: 'en',
     ],
