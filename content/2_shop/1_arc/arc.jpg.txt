@@ -2,4 +2,8 @@ Alt: Framed print of concentric pink arcs above a black baseline
 
 ----
 
+Template: image
+
+----
+
 Uuid: 0bdjw3adclforro5

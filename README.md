@@ -1,6 +1,6 @@
 # WireGum × Kirby starter
 
-A small, production-minded storefront starter for [Kirby](https://getkirby.com) and [WireGum](https://wiregum.com).
+A small, production-minded storefront starter for [Kirby 6](https://getkirby.com) and [WireGum](https://wiregum.com).
 
 Kirby owns the editorial layer: pages, copy and product imagery stay in the Panel. WireGum provides live prices, variants, cart state and Stripe Checkout through its storefront widget. Stripe handles the payments.
 
@@ -20,7 +20,7 @@ Read the full integration guide at [wiregum.com/docs/kirby](https://wiregum.com/
 
 ## Requirements
 
-- PHP 8.2 or newer
+- PHP 8.3 or newer
 - Composer
 - Node.js 18.20 or newer
 - A [Kirby license](https://getkirby.com/buy) for any public site — trying it locally is free
@@ -75,23 +75,25 @@ The key integration points carry short code comments explaining each pattern.
 
 ## Editing content
 
-Everything editorial is in the Panel: the home hero and featured products, the shop introduction, and per-product copy, imagery, fallback price and CTA label. The site blueprint stays free of infrastructure settings by design.
+Everything editorial is in the Panel: the home hero and featured products, the shop introduction, the not-found message, and per-product copy, imagery, fallback price and CTA label. The site blueprint stays free of infrastructure settings by design.
 
 ## Project structure
 
 ```text
 assets/css/tailwind.css    Design tokens and WireGum widget styling (Tailwind v4)
 content/                   Seeded content and demo product images
-site/blueprints/           Panel schemas for Site, Home, Shop and Product
+site/blueprints/           Panel schemas for Site, Home, Shop, Product and Error
 site/controllers/          Template logic (featured products, catalog)
+site/models/               Page model for products (cover image with fallback)
+site/plugins/              Cache busting for css() and js()
 site/snippets/             Layout, header, footer, product card, cart drawer
 site/templates/            Storefront page templates
-src/js/                    Cart drawer a11y and wordmark effect
+src/js/                    Cart drawer a11y, cart badge and wordmark effect
 ```
 
 ## Deploying
 
-Deploy like any Kirby site: PHP 8.2+, point the web server at the project root, make `media/`, `site/cache/`, `site/sessions/` and `site/accounts/` writable, and set the `WIREGUM_*` env vars for the target host. Remember to authorize the production origin in WireGum.
+Deploy like any Kirby site: PHP 8.3+, point the web server at the project root, make `media/`, `site/cache/`, `site/sessions/` and `site/accounts/` writable, and set the `WIREGUM_*` env vars for the target host. Remember to authorize the production origin in WireGum.
 
 ## Links
 

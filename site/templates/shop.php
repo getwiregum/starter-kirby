@@ -1,5 +1,4 @@
 <?php snippet('layout', slots: true) ?>
-<?php slot() ?>
 
 <section class="wrapper pt-16 md:pt-24">
   <div class="flex flex-wrap items-end justify-between gap-6">
@@ -21,4 +20,4 @@
   </div>
 </section>
 
-<?php endslot() ?>
+<?php endsnippet() ?>

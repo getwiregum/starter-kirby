@@ -1,8 +1,7 @@
 <?php snippet('layout', slots: true) ?>
-<?php slot() ?>
 
 <!-- A WireGum reference connects this Kirby page to a WireGum product. Public ID and slug both work; the wg_… ID stays stable across renames. -->
-<article class="wrapper py-10 md:py-16" data-wiregum-product="<?= $page->wiregumProductId()->esc() ?>">
+<article class="wrapper py-10 md:py-16" data-wiregum-product="<?= $page->wiregumProductId()->esc('attr') ?>">
   <a class="mb-8 inline-flex items-center gap-1.5 text-sm font-semibold no-underline transition hover:opacity-70" href="<?= $shop->url() ?>">
     <svg class="h-4 w-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></svg>
     Back to shop
@@ -10,8 +9,9 @@
 
   <div class="grid items-start gap-10 md:grid-cols-2 lg:gap-16">
     <div class="overflow-hidden rounded-[10px] bg-surface-muted md:sticky md:top-24">
-      <?php if ($cover): ?>
-        <img class="aspect-square h-full w-full object-cover" src="<?= $cover->thumb(['width' => 1200, 'height' => 1200, 'crop' => true])->url() ?>" alt="<?= esc($cover->alt()->value() ?: $page->title()->value()) ?>">
+      <?php if ($cover = $page->cover()): ?>
+        <?php $image = $cover->crop(1200, 1200) ?>
+        <img class="aspect-square h-full w-full object-cover" src="<?= $image->url() ?>" width="<?= $image->width() ?>" height="<?= $image->height() ?>" alt="<?= $cover->alt()->or($page->title())->esc('attr') ?>">
       <?php endif ?>
     </div>
 
@@ -48,4 +48,4 @@
   </div>
 </article>
 
-<?php endslot() ?>
+<?php endsnippet() ?>

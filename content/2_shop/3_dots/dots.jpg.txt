@@ -2,4 +2,8 @@ Alt: Framed print of a white dot grid on black with one pink dot
 
 ----
 
+Template: image
+
+----
+
 Uuid: pddreitbvn7h5sec

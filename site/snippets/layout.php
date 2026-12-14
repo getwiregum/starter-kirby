@@ -8,12 +8,13 @@
   <?php snippet('header') ?>
 
   <main id="main" class="flex-1">
+    <!-- $slot holds everything a template renders between snippet('layout', slots: true) and endsnippet(). -->
     <?= $slot ?>
   </main>
 
   <?php snippet('footer') ?>
   <?php snippet('cart-drawer') ?>
 
-  <?= js('assets/js/site.js', ['defer' => true, 'type' => 'module']) ?>
+  <?= js('assets/js/site.js', ['type' => 'module']) ?>
 </body>
 </html>

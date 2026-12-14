@@ -2,4 +2,8 @@ Alt: Framed print of black vertical bars in varying widths
 
 ----
 
+Template: image
+
+----
+
 Uuid: mq5ehmtf2rstul7o

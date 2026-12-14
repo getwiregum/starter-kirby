@@ -363,9 +363,10 @@
     opacity: 0.35;
   }
 
-  /* Hide totals and checkout while the cart is empty. */
+  /* While the cart is empty, hide the list, totals and checkout so the
+     empty message can sit in the middle of the drawer. */
   .wiregum-cart:has([data-wiregum-cart-empty]:not([hidden]))
-    [data-cart-footer] {
+    :is([data-wiregum-cart-items], [data-cart-footer]) {
     display: none;
   }
 }
