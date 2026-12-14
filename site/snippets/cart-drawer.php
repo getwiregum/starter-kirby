@@ -16,7 +16,7 @@
     <div class="wiregum-cart min-h-0 flex-1 px-6 py-6" data-wiregum-cart>
       <div data-wiregum-cart-empty>
         <span>Your cart is empty.</span>
-        <a class="text-ink" href="<?= page('shop')->url() ?>">Browse the shop</a>
+        <a class="font-semibold underline" href="<?= page('shop')->url() ?>">Browse the shop</a>
       </div>
 
       <ul data-wiregum-cart-items>

@@ -4,48 +4,46 @@ icon: cart
 columns:
   main:
     width: 2/3
-    sections:
-      content:
-        type: fields
-        fields:
-          shortDescription:
-            label: Card description
-            type: textarea
-            buttons: false
-            maxlength: 180
-            help: Shown on product cards and used as the meta description.
-          description:
-            label: Product description
-            type: textarea
-            size: medium
-          cover:
-            label: Cover image
-            type: files
-            max: 1
-            layout: cards
-            image:
-              cover: true
-              ratio: 1/1
-            uploads:
-              template: image
+    fields:
+      shortDescription:
+        label: Card description
+        type: textarea
+        buttons: false
+        maxlength: 180
+        help: Shown on product cards and used as the meta description.
+      description:
+        label: Product description
+        type: textarea
+        size: medium
+      cover:
+        label: Cover image
+        type: filepicker
+        query: page.images
+        multiple: false
+        layout: cards
+        image:
+          cover: true
+          ratio: 1/1
+        # New uploads get the image blueprint (site/blueprints/files/image.yml)
+        uploads:
+          template: image
   side:
     width: 1/3
-    sections:
+    fields:
       commerce:
         label: WireGum
-        type: fields
-        fields:
-          wiregumProductId:
-            label: WireGum product ID
-            type: text
-            required: true
-            help: >
-              A product reference from WireGum → Products. Both the public ID (wg_1234567890) and the slug work: the ID survives renames, the slug is easier to read.
-          fallbackPrice:
-            label: Fallback price
-            type: text
-            help: Optional. Shown until the live price loads. Include the currency symbol, for example €32.00.
-          ctaLabel:
-            label: Add-to-cart label
-            type: text
-            default: Add to cart
+        type: headline
+      wiregumProductId:
+        label: WireGum product ID
+        type: text
+        required: true
+        help: >
+          A product reference from WireGum → Products. Both the public ID (wg_1234567890) and the slug work: the ID survives renames, the slug is easier to read.
+      fallbackPrice:
+        label: Fallback price
+        type: text
+        help: Optional. Shown until the live price loads. Include the currency symbol, for example €32.00.
+      ctaLabel:
+        label: Add-to-cart label
+        type: text
+        default: Add to cart

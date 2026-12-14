@@ -1,5 +1,4 @@
 <?php snippet('layout', slots: true) ?>
-<?php slot() ?>
 
 <section class="wrapper pb-16 pt-20 md:pb-24 md:pt-32">
   <h1 class="display max-w-5xl text-5xl sm:text-7xl md:text-8xl"><?= $page->headline()->or($page->title())->esc() ?></h1>
@@ -52,4 +51,4 @@
   </section>
 <?php endif ?>
 
-<?php endslot() ?>
+<?php endsnippet() ?>

@@ -9,26 +9,21 @@ options:
 columns:
   main:
     width: 2/3
-    sections:
+    fields:
       products:
-        headline: Products
-        type: pages
-        template: product
+        label: Products
+        type: pagelist
+        blueprints: product
         layout: cards
         image:
-          query: page.cover.toFile
+          query: page.cover
           cover: true
           ratio: 1/1
-        create:
-          - product
   side:
     width: 1/3
-    sections:
-      content:
-        type: fields
-        fields:
-          text:
-            label: Introduction
-            type: textarea
-            size: small
-            buttons: false
+    fields:
+      text:
+        label: Introduction
+        type: textarea
+        size: small
+        buttons: false

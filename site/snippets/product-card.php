@@ -7,13 +7,14 @@ $quickAdd ??= false;
 $portrait ??= false;
 $headingLevel ??= 'h2';
 
-$cover = $product->cover()->toFile() ?? $product->image();
-$alt = $cover?->alt()->value() ?: $product->title()->value();
+// cover() is a model method: see site/models/product.php
+$cover = $product->cover();
 ?>
-<article class="group flex flex-col" data-wiregum-product="<?= $product->wiregumProductId()->esc() ?>">
-  <a class="block overflow-hidden rounded-[10px] bg-surface-muted <?= $portrait ? 'aspect-4/5' : 'aspect-square' ?> no-underline" href="<?= $product->url() ?>" aria-label="View <?= $product->title()->esc() ?>" tabindex="-1">
+<article class="group flex flex-col" data-wiregum-product="<?= $product->wiregumProductId()->esc('attr') ?>">
+  <a class="block overflow-hidden rounded-[10px] bg-surface-muted <?= $portrait ? 'aspect-4/5' : 'aspect-square' ?> no-underline" href="<?= $product->url() ?>" aria-label="View <?= $product->title()->esc('attr') ?>" tabindex="-1">
     <?php if ($cover): ?>
-      <img class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" src="<?= $cover->thumb(['width' => 900, 'height' => $portrait ? 1125 : 900, 'crop' => true])->url() ?>" alt="<?= esc($alt) ?>">
+      <?php $image = $cover->crop(900, $portrait ? 1125 : 900) ?>
+      <img class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" src="<?= $image->url() ?>" width="<?= $image->width() ?>" height="<?= $image->height() ?>" alt="<?= $cover->alt()->or($product->title())->esc('attr') ?>" loading="lazy">
     <?php endif ?>
   </a>
 

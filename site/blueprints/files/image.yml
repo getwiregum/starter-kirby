@@ -7,3 +7,4 @@ fields:
   alt:
     label: Alternative text
     type: text
+    help: Describe the image for screen readers. Falls back to the page title when empty.

@@ -5,3 +5,11 @@ options:
   changeStatus: false
   changeSlug: false
   delete: false
+
+fields:
+  text:
+    label: Message
+    type: textarea
+    size: small
+    buttons: false
+    help: Shown below the title on every page that cannot be found.
